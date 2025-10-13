@@ -23,7 +23,7 @@ Ensure you have the following installed:
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/EmotiTrack.git
+   git clone https://github.com/mohtashimkhan22/EmotiTrack.git
    cd EmotiTrack
    ```
 2. Create a virtual environment (optional but recommended):
